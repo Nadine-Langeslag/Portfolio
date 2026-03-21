@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  background-color: #8A9A5B;
+  color: #1F1F1F;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Titles */
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+/* Project cards */
+#projects div {
+  background-color: #F5F5F5;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+/* Links */
+a {
+  color: #2E3A1F;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Home section */
+#home {
+  text-align: center;
+  padding-top: 80px;
+}
+
+/* Contact */
+#contact {
+  text-align: center;
+}
