@@ -1,64 +1,350 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nadine | Full Stack Developer</title>
-  <link rel="stylesheet" href="./src/page/index.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Nadine Langeslag, Full Stack Developer. Explore selected web development projects, skills, and experience."
+    />
+    <meta name="theme-color" content="#f7f7f2" />
+    <title>Nadine Langeslag | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/page/index.css" />
+    <script src="./src/page/index.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Nadine Langeslag, home"
+        >NL<span>.</span></a
+      >
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <button
+        class="language-toggle"
+        type="button"
+        aria-label="Cambiar idioma a español"
+        aria-pressed="false"
+      >
+        ES <span aria-hidden="true">↗</span>
+      </button>
+    </header>
 
-  <!-- HOME -->
-  <section id="home">
-    <h1>Hi, I’m Nadine</h1>
-    <p>a Full Stack Developer in training. <br>
-    I build responsive and interactive web applications using HTML, CSS, and JavaScript, and I’m currently expanding my skills in React and backend development. 
-    <br>
-    My background as a medical interpreter and tour leader has strengthened my ability to communicate clearly, adapt quickly, and collaborate effectively in diverse environments.</p>
-  </section>
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">FULL STACK DEVELOPER</p>
+          <h1 data-i18n="heroTitle">
+            Building useful things<br />for the web.
+          </h1>
+          <p class="hero-intro" data-i18n="heroIntro">
+            I'm Nadine, a Full Stack Developer with a diverse professional
+            background and a curiosity for how things work. I enjoy turning
+            ideas into clear, functional applications.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="button button-primary"
+              href="#projects"
+              data-i18n="heroButton"
+              >Explore my work <span aria-hidden="true">↓</span></a
+            >
+            <a class="text-link" href="#contact" data-i18n="heroContact"
+              >Get in touch ↗</a
+            >
+          </div>
+        </div>
+        <div class="hero-portrait-wrap">
+          <div class="portrait-frame">
+            <img
+              src="./src/images/NadineLangeslag.jpg"
+              alt="Portrait of Nadine Langeslag"
+            />
+          </div>
+          <p class="portrait-note" data-i18n="portraitNote">
+            Based in Colombia · Working worldwide
+          </p>
+          <span class="hero-spark" aria-hidden="true">✳</span>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about section"
+          >SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a
+        >
+      </section>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I am a Full Stack Developer in training currently completing the TripleTen Bootcamp, where I build web applications using HTML, CSS, and JavaScript while expanding into modern frameworks and backend technologies.
-        <br>
-        My background as a medical interpreter, tour leader, and trainer has strengthened my communication skills, adaptability, and ability to solve problems in fast-paced environments. I also co-managed a small recycling business, gaining hands-on experience in operations and ownership. 
-        <br>
-        Growing up in a Dutch family in Ecuador and now living in Colombia, I developed a multicultural perspective and the ability to connect with people from diverse backgrounds. I am fluent in English, Spanish, and Dutch. 
-        <br>
-        As I transition into tech, I am focused on continuing to grow as a developer and contribute to collaborative, user-focused projects. </p>
-  </section>
+      <section class="about-section section-wrap" id="about">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="aboutEyebrow">A LITTLE ABOUT ME</p>
+          <h2 data-i18n="aboutTitle">
+            A different path.<br />A practical mindset.
+          </h2>
+        </div>
+        <div class="about-copy">
+          <p data-i18n="aboutP1">
+            I completed the TripleTen Full Stack Development Bootcamp, where I
+            built web applications with HTML, CSS, JavaScript, and React, and
+            gained hands-on experience with Node.js, Express, and MongoDB.
+          </p>
+          <p data-i18n="aboutP2">
+            Before moving into tech, I worked in medical interpretation,
+            training, and international tourism, and studied environmental
+            sciences. These experiences shaped the way I approach problems: with
+            curiosity, responsibility, attention to detail, and clear
+            communication.
+          </p>
+          <p data-i18n="aboutP3">
+            I speak English, Spanish, and Dutch, and bring a multicultural
+            perspective to the teams and projects I work with.
+          </p>
+          <div class="language-pills">
+            <span>English</span><span>Español</span><span>Nederlands</span>
+          </div>
+        </div>
+      </section>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <h2>Projects</h2>
+      <section
+        class="skills-section section-wrap"
+        aria-labelledby="skills-title"
+      >
+        <div class="section-heading compact">
+          <p class="eyebrow" data-i18n="skillsEyebrow">TOOLS I WORK WITH</p>
+          <h2 id="skills-title" data-i18n="skillsTitle">My toolkit</h2>
+        </div>
+        <div class="skills-list">
+          <span>JavaScript</span><span>React</span><span>HTML5</span
+          ><span>CSS3</span><span>Node.js</span><span>Express</span
+          ><span>MongoDB</span><span>Mongoose</span><span>REST APIs</span
+          ><span>Git & GitHub</span>
+        </div>
+      </section>
 
-    <div>
-      <h3>Homeland</h3>
-      <p>
-        A responsive gallery website built with HTML and CSS, designed to adapt seamlessly across different screen sizes.
-      </p>
-      <a href="https://nadine-langeslag.github.io/web_project_homeland/">Live Demo</a>
-      <a href="https://github.com/Nadine-Langeslag/web_project_homeland">GitHub</a>
-    </div>
+      <section class="projects-section" id="projects">
+        <div class="section-wrap projects-intro">
+          <div>
+            <p class="eyebrow" data-i18n="projectsEyebrow">SELECTED WORK</p>
+            <h2 data-i18n="projectsTitle">Projects with purpose.</h2>
+          </div>
+          <p data-i18n="projectsIntro">
+            A couple of applications where I brought together frontend, backend,
+            and the details that make a product useful.
+          </p>
+        </div>
 
-    <div>
-      <h3>Around</h3>
-      <p>
-        An interactive web application that allows users to edit their profile and interact with dynamic content.
-      </p>
-      <a href="https://nadine-langeslag.github.io/web_project_around/">Live Demo</a>
-      <a href="https://github.com/Nadine-Langeslag/web_project_around">GitHub</a>
-    </div>
+        <article class="project project-explore section-wrap">
+          <div class="project-topline">
+            <span class="project-number">01 / 02</span
+            ><span class="project-type" data-i18n="exploreType"
+              >FULL STACK · TRAVEL</span
+            >
+          </div>
+          <div class="project-layout">
+            <div class="project-info">
+              <h3>Explore Colombia</h3>
+              <p class="project-description" data-i18n="exploreDescription">
+                A travel discovery application that helps people explore
+                destinations and places of interest across Colombia. Users can
+                search and save places, check local weather, explore maps, and
+                share their experiences.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>JavaScript</span><span>Node.js</span
+                ><span>Express</span><span>MongoDB</span><span>Geoapify</span
+                ><span>Open-Meteo</span>
+              </div>
+              <ul class="project-highlights">
+                <li data-i18n="exploreFeature1">
+                  Authentication and protected features
+                </li>
+                <li data-i18n="exploreFeature2">
+                  Saved destinations and shared experiences
+                </li>
+                <li data-i18n="exploreFeature3">
+                  Weather data, maps, and responsive layouts
+                </li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="button button-primary"
+                  href="https://explore-colombia.mooo.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="liveDemo"
+                  >Live application ↗</a
+                ><a
+                  class="text-link"
+                  href="https://github.com/Nadine-Langeslag/explore-colombia-frontend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub ↗</a
+                >
+              </div>
+            </div>
+            <a
+              class="project-main-image"
+              href="./src/images/explore-colombia-homepage-desktop.png"
+              target="_blank"
+              aria-label="Open Explore Colombia homepage screenshot"
+              ><img
+                src="./src/images/explore-colombia-homepage-desktop.png"
+                alt="Explore Colombia desktop homepage showing the hero banner and destination cards"
+                loading="lazy"
+            /></a>
+          </div>
+          <div class="project-gallery explore-gallery">
+            <figure>
+              <a
+                href="./src/images/explore-colombia-tatacoa-desert-desktop.png"
+                target="_blank"
+                ><img
+                  src="./src/images/explore-colombia-tatacoa-desert-desktop.png"
+                  alt="Tatacoa Desert destination detail page"
+                  loading="lazy"
+              /></a>
+              <figcaption data-i18n="tatacoaCaption">
+                Destination detail · Tatacoa Desert
+              </figcaption>
+            </figure>
+            <figure>
+              <a
+                href="./src/images/explore-colombia-about-desktop.png"
+                target="_blank"
+                ><img
+                  src="./src/images/explore-colombia-about-desktop.png"
+                  alt="About Explore Colombia page"
+                  loading="lazy"
+              /></a>
+              <figcaption data-i18n="aboutCaption">
+                About the project
+              </figcaption>
+            </figure>
+            <figure class="mobile-shot">
+              <a
+                href="./src/images/explore-colombia-mobile-destinations.png"
+                target="_blank"
+                ><img
+                  src="./src/images/explore-colombia-mobile-destinations.png"
+                  alt="Explore Colombia destinations page on a mobile phone"
+                  loading="lazy"
+              /></a>
+              <figcaption data-i18n="mobileCaption">
+                Responsive mobile experience
+              </figcaption>
+            </figure>
+          </div>
+        </article>
 
-  </section>
+        <article class="project project-around section-wrap">
+          <div class="project-topline">
+            <span class="project-number">02 / 02</span
+            ><span class="project-type" data-i18n="aroundType"
+              >FULL STACK · SOCIAL APP</span
+            >
+          </div>
+          <div class="project-layout around-layout">
+            <div class="project-info">
+              <h3>Around</h3>
+              <p class="project-description" data-i18n="aroundDescription">
+                A social photo-sharing application where users can create
+                profiles, add places they like, and interact with other people's
+                posts through likes.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>JavaScript</span><span>Node.js</span
+                ><span>Express</span><span>MongoDB</span><span>Mongoose</span
+                ><span>JWT</span>
+              </div>
+              <ul class="project-highlights">
+                <li data-i18n="aroundFeature1">
+                  User registration and authentication
+                </li>
+                <li data-i18n="aroundFeature2">
+                  Profile editing and avatar updates
+                </li>
+                <li data-i18n="aroundFeature3">
+                  Create, delete, and like photo cards
+                </li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="button button-primary"
+                  href="https://aroundb-nadine.mooo.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="liveDemo"
+                  >Live application ↗</a
+                ><a
+                  class="text-link"
+                  href="https://github.com/Nadine-Langeslag/web_project_around_express"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="backendCode"
+                  >Backend code ↗</a
+                >
+              </div>
+            </div>
+            <a
+              class="project-main-image around-main-image"
+              href="./src/images/around-homepage-desktop.png"
+              target="_blank"
+              aria-label="Open Around desktop screenshot"
+              ><img
+                src="./src/images/around-homepage-desktop.png"
+                alt="Around desktop profile page with four photo cards"
+                loading="lazy"
+            /></a>
+          </div>
+          <div class="project-gallery around-gallery">
+            <figure class="mobile-shot">
+              <a href="./src/images/around-homepage-mobile.png" target="_blank"
+                ><img
+                  src="./src/images/around-homepage-mobile.png"
+                  alt="Around profile and photo feed on a mobile phone"
+                  loading="lazy"
+              /></a>
+              <figcaption data-i18n="aroundMobileCaption">
+                Responsive mobile experience
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+      </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: nadine_langeslag@hotmail.com</p>
-    <p>LinkedIn: www.linkedin.com/in/nadine-langeslag-17791a153 </p>
-  </section>
+      <section class="contact-section section-wrap" id="contact">
+        <p class="eyebrow" data-i18n="contactEyebrow">LET'S CONNECT</p>
+        <h2 data-i18n="contactTitle">
+          Have a project or an opportunity in mind?
+        </h2>
+        <p data-i18n="contactText">I'd be happy to hear from you.</p>
+        <a class="contact-email" href="mailto:nadine_langeslag@hotmail.com"
+          >nadine_langeslag@hotmail.com ↗</a
+        >
+        <div class="social-links">
+          <a
+            href="https://www.linkedin.com/in/nadine-langeslag-17791a153/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn ↗</a
+          ><a
+            href="https://github.com/Nadine-Langeslag"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub ↗</a
+          >
+        </div>
+      </section>
+    </main>
 
-</body>
+    <footer class="site-footer section-wrap">
+      <a class="wordmark" href="#home">NL<span>.</span></a>
+      <p data-i18n="footerText">Designed & built by Nadine Langeslag · 2026</p>
+      <a href="#home" data-i18n="backTop">Back to top ↑</a>
+    </footer>
+  </body>
 </html>
